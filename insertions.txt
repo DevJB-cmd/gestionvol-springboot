@@ -1,0 +1,408 @@
+Avion
+
+[
+  {
+    "code": "A320-001",
+    "type": "Airbus A320",
+    "capacite": 180,
+    "compagnie": "AIR FRANCE"
+  },
+  {
+    "code": "B737-800",
+    "type": "Boeing 737",
+    "capacite": 189,
+    "compagnie": "RYANAIR"
+  },
+  {
+    "code": "A330-200",
+    "type": "Airbus A330",
+    "capacite": 250,
+    "compagnie": "QATAR AIRWAYS"
+  },
+  {
+    "code": "B777-300",
+    "type": "Boeing 777",
+    "capacite": 396,
+    "compagnie": "EMIRATES"
+  },
+  {
+    "code": "A350-900",
+    "type": "Airbus A350",
+    "capacite": 325,
+    "compagnie": "ETHIOPIAN AIRLINES"
+  },
+  {
+    "code": "B787-9",
+    "type": "Boeing 787 Dreamliner",
+    "capacite": 290,
+    "compagnie": "BRITISH AIRWAYS"
+  },
+  {
+    "code": "ATR-72",
+    "type": "ATR 72",
+    "capacite": 72,
+    "compagnie": "ASKY AIRLINES"
+  },
+  {
+    "code": "CRJ-900",
+    "type": "Bombardier CRJ900",
+    "capacite": 90,
+    "compagnie": "AIR CANADA"
+  },
+  {
+    "code": "A220-100",
+    "type": "Airbus A220",
+    "capacite": 120,
+    "compagnie": "DELTA AIRLINES"
+  },
+  {
+    "code": "B737-MAX",
+    "type": "Boeing 737 MAX",
+    "capacite": 210,
+    "compagnie": "UNITED AIRLINES"
+  }
+]
+
+
+Vol 
+
+{
+  "depart": "LOME",
+  "arrivee": "ABIDJAN",
+  "dateDepart": "2026-02-01T08:00:00",
+  "dateArrivee": "2026-02-01T09:30:00"
+}
+{
+  "depart": "LOME",
+  "arrivee": "ACCRA",
+  "dateDepart": "2026-02-02T10:15:00",
+  "dateArrivee": "2026-02-02T11:00:00"
+}
+{
+  "depart": "ABIDJAN",
+  "arrivee": "DAKAR",
+  "dateDepart": "2026-02-03T06:45:00",
+  "dateArrivee": "2026-02-03T09:15:00"
+}
+{
+  "depart": "ACCRA",
+  "arrivee": "LAGOS",
+  "dateDepart": "2026-02-04T14:00:00",
+  "dateArrivee": "2026-02-04T15:10:00"
+}
+{
+  "depart": "LAGOS",
+  "arrivee": "NAIROBI",
+  "dateDepart": "2026-02-05T22:00:00",
+  "dateArrivee": "2026-02-06T05:30:00"
+}
+{
+  "depart": "PARIS",
+  "arrivee": "LOME",
+  "dateDepart": "2026-02-06T19:30:00",
+  "dateArrivee": "2026-02-07T03:10:00"
+}
+{
+  "depart": "ISTANBUL",
+  "arrivee": "PARIS",
+  "dateDepart": "2026-02-07T09:00:00",
+  "dateArrivee": "2026-02-07T12:40:00"
+}
+{
+  "depart": "DUBAI",
+  "arrivee": "ISTANBUL",
+  "dateDepart": "2026-02-08T02:15:00",
+  "dateArrivee": "2026-02-08T06:45:00"
+}
+{
+  "depart": "NEW YORK",
+  "arrivee": "PARIS",
+  "dateDepart": "2026-02-09T18:00:00",
+  "dateArrivee": "2026-02-10T07:30:00"
+}
+{
+  "depart": "LONDON",
+  "arrivee": "NEW YORK",
+  "dateDepart": "2026-02-10T12:00:00",
+  "dateArrivee": "2026-02-10T20:00:00"
+}
+Aeroport
+
+{
+  "code": "LFW",
+  "nom": "Aéroport International Gnassingbé Eyadéma",
+  "ville": "Lomé",
+  "pays": "Togo",
+  "avion": {
+    "id": 1,
+    "code": "A320-001",
+    "type": "Airbus A320",
+    "capacite": 180,
+    "compagnie": "AIR FRANCE"
+  }
+}
+{
+  "code": "ABJ",
+  "nom": "Aéroport Félix Houphouët-Boigny",
+  "ville": "Abidjan",
+  "pays": "Côte d'Ivoire",
+  "avion": {
+    "id": 2,
+    "code": "B737-800",
+    "type": "Boeing 737",
+    "capacite": 189,
+    "compagnie": "RYANAIR"
+  }
+}
+{
+  "code": "ACC",
+  "nom": "Kotoka International Airport",
+  "ville": "Accra",
+  "pays": "Ghana",
+  "avion": {
+    "id": 3,
+    "code": "A330-200",
+    "type": "Airbus A330",
+    "capacite": 250,
+    "compagnie": "QATAR AIRWAYS"
+  }
+}
+{
+  "code": "LOS",
+  "nom": "Murtala Muhammed International Airport",
+  "ville": "Lagos",
+  "pays": "Nigeria",
+  "avion": {
+    "id": 4,
+    "code": "B777-300",
+    "type": "Boeing 777",
+    "capacite": 396,
+    "compagnie": "EMIRATES"
+  }
+}
+{
+  "code": "DSS",
+  "nom": "Aéroport International Blaise Diagne",
+  "ville": "Dakar",
+  "pays": "Sénégal",
+  "avion": {
+    "id": 5,
+    "code": "A350-900",
+    "type": "Airbus A350",
+    "capacite": 325,
+    "compagnie": "ETHIOPIAN AIRLINES"
+  }
+}
+{
+  "code": "CDG",
+  "nom": "Aéroport Charles de Gaulle",
+  "ville": "Paris",
+  "pays": "France",
+  "avion": {
+    "id": 6,
+    "code": "B787-9",
+    "type": "Boeing 787 Dreamliner",
+    "capacite": 290,
+    "compagnie": "BRITISH AIRWAYS"
+  }
+}
+{
+  "code": "JFK",
+  "nom": "John F. Kennedy International Airport",
+  "ville": "New York",
+  "pays": "États-Unis",
+  "avion": {
+    "id": 7,
+    "code": "ATR-72",
+    "type": "ATR 72",
+    "capacite": 72,
+    "compagnie": "ASKY AIRLINES"
+  }
+}
+{
+  "code": "DXB",
+  "nom": "Dubai International Airport",
+  "ville": "Dubai",
+  "pays": "Émirats Arabes Unis",
+  "avion": {
+    "id": 8,
+    "code": "CRJ-900",
+    "type": "Bombardier CRJ900",
+    "capacite": 90,
+    "compagnie": "AIR CANADA"
+  }
+}
+{
+  "code": "IST",
+  "nom": "Istanbul Airport",
+  "ville": "Istanbul",
+  "pays": "Turquie",
+  "avion": {
+    "id": 9,
+    "code": "A220-100",
+    "type": "Airbus A220",
+    "capacite": 120,
+    "compagnie": "DELTA AIRLINES"
+  }
+}
+{
+  "code": "LHR",
+  "nom": "Heathrow Airport",
+  "ville": "Londres",
+  "pays": "Royaume-Uni",
+  "avion": {
+    "id": 10,
+    "code": "B737-MAX",
+    "type": "Boeing 737 MAX",
+    "capacite": 210,
+    "compagnie": "UNITED AIRLINES"
+  }
+}
+
+UTILISATEURS
+
+{
+  "nom": "Doe",
+  "prenom": "John",
+  "sexe": "M",
+  "adresse": "Lomé",
+  "telephone": "90000001",
+  "email": "john.doe@email.com",
+  "username": "johndoe",
+  "password": "pass123"
+}
+{
+  "nom": "Smith",
+  "prenom": "Anna",
+  "sexe": "F",
+  "adresse": "Accra",
+  "telephone": "90000002",
+  "email": "anna.smith@email.com",
+  "username": "annasmith",
+  "password": "pass123"
+}
+{
+  "nom": "Martin",
+  "prenom": "Paul",
+  "sexe": "M",
+  "adresse": "Abidjan",
+  "telephone": "90000003",
+  "email": "paul.martin@email.com",
+  "username": "pmartin",
+  "password": "pass123"
+}
+{
+  "nom": "Dupont",
+  "prenom": "Claire",
+  "sexe": "F",
+  "adresse": "Paris",
+  "telephone": "90000004",
+  "email": "claire.dupont@email.com",
+  "username": "cdupont",
+  "password": "pass123"
+}
+{
+  "nom": "Diallo",
+  "prenom": "Ibrahima",
+  "sexe": "M",
+  "adresse": "Dakar",
+  "telephone": "90000005",
+  "email": "ibrahima.diallo@email.com",
+  "username": "idiallo",
+  "password": "pass123"
+}
+{
+  "nom": "Mensah",
+  "prenom": "Kwame",
+  "sexe": "M",
+  "adresse": "Kumasi",
+  "telephone": "90000006",
+  "email": "kwame.mensah@email.com",
+  "username": "kmensah",
+  "password": "pass123"
+}
+{
+  "nom": "Johnson",
+  "prenom": "Emily",
+  "sexe": "F",
+  "adresse": "London",
+  "telephone": "90000007",
+  "email": "emily.johnson@email.com",
+  "username": "ejohnson",
+  "password": "pass123"
+}
+
+
+CLIENTS
+
+{
+  "nom": "Kossi",
+  "prenom": "Yaw",
+  "sexe": "M",
+  "adresse": "Lomé",
+  "telephone": "91000001",
+  "email": "yaw.kossi@email.com",
+  "numero": "CL001",
+  "dateInscription": "2026-01-10"
+}
+{
+  "nom": "Afi",
+  "prenom": "Ama",
+  "sexe": "F",
+  "adresse": "Tsévié",
+  "telephone": "91000002",
+  "email": "ama.afi@email.com",
+  "numero": "CL002",
+  "dateInscription": "2026-01-11"
+}
+{
+  "nom": "Traoré",
+  "prenom": "Moussa",
+  "sexe": "M",
+  "adresse": "Bamako",
+  "telephone": "91000003",
+  "email": "moussa.traore@email.com",
+  "numero": "CL003",
+  "dateInscription": "2026-01-12"
+}
+{
+  "nom": "Ouattara",
+  "prenom": "Aminata",
+  "sexe": "F",
+  "adresse": "Bouaké",
+  "telephone": "91000004",
+  "email": "aminata.ouattara@email.com",
+  "numero": "CL004",
+  "dateInscription": "2026-01-13"
+}
+{
+  "nom": "Sow",
+  "prenom": "Mamadou",
+  "sexe": "M",
+  "adresse": "Conakry",
+  "telephone": "91000005",
+  "email": "mamadou.sow@email.com",
+  "numero": "CL005",
+  "dateInscription": "2026-01-14"
+}
+{
+  "nom": "Diallo",
+  "prenom": "Fatou",
+  "sexe": "F",
+  "adresse": "Labé",
+  "telephone": "91000006",
+  "email": "fatou.diallo@email.com",
+  "numero": "CL006",
+  "dateInscription": "2026-01-15"
+}
+{
+  "nom": "Mensah",
+  "prenom": "Akosua",
+  "sexe": "F",
+  "adresse": "Accra",
+  "telephone": "91000007",
+  "email": "akosua.mensah@email.com",
+  "numero": "CL007",
+  "dateInscription": "2026-01-16"
+}
+
